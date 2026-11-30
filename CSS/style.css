@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ol,ul{
+    list-style-type: none;
+}
+
+.navbar{
+   
+   background-color: black !important;
+}
+.collapse ul li a{
+    display: flex;
+    gap: 50px !important;
+    color: aliceblue !important;
+}
+
+.btn{
+    background-color:#ff5029;
+    border: none;
+    color: #fff;
+    transition: all linear 0.3s;
+}
+
+#bannerPart{
+    padding: 100px 100px;
+    background-color: black !important;
+}
+.container{
+    width: 1320px;
+    
+}
